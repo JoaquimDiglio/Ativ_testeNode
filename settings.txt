@@ -1,0 +1,4 @@
+root: C:\Users\Aluno\Desktop\app_exercicio_15-08-2025 
+path: C:\Program Files\nodejs 
+arch: 64 
+proxy: none
